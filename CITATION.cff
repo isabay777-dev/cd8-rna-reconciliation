@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+title: "Paired RNA count reconciliation for public CD8 T-cell exports"
+type: software
+version: 1.0.0
+date-released: "2026-12-11"
+authors:
+  - family-names: "Yesmagambetov"
+    given-names: "Issabay"
+    orcid: "https://orcid.org/0009-0000-4277-9524"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25069208
+repository-code: "https://github.com/isabay777-dev/cd8-rna-reconciliation"

@@ -1,0 +1,10 @@
+{
+  "full_matrix_cells": 12677,
+  "full_matrix_matches": 12677,
+  "donors": 6,
+  "requested_inputs": 256,
+  "measured_inputs": 254,
+  "sampled_cells": 60,
+  "sampled_feature_values": 15240,
+  "max_abs_log1p_difference": 5.329070518200751e-15
+}

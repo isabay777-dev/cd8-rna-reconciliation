@@ -1,0 +1,10 @@
+{
+  "accession": "GSE278692",
+  "checked_inputs_sha256": {
+    "GSE278692_HNSCC_CD8TIL_AData.h5ad": "71510024a8f95a51fde2b1dd641da5678dcfca9f47c58c024af6eb31d9e7e847",
+    "GSE278692_HNSCC_CD8TIL_metadata.csv.gz": "c264582baf1c8dec63b5f78adbe83ff6389fa2bbcf91d5d10edfa6a9369b6cd0",
+    "GSE278692_HNSCC_CD8TIL_RNACounts.rds.gz": "356d461086bfcc0aaa28f98846389939392052fe8f03c17643687b232e6ee264"
+  },
+  "comparison": "H5AD X row sums paired by literal barcode with RDS RNA column sums",
+  "outcomes_accessed": false
+}
